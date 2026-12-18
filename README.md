@@ -1,4 +1,4 @@
-# Python Code Automation Scripts (`automation.py` & Mobile Variants)
+# Python Code Automation Scripts (Windows & Mobile Variants)
 
 This repository contains Python standard-library automation scripts that generate and emit Python code blocks, loops, classes, functions, comprehensions, and exception handlers while tracking indentation automatically.
 

@@ -1,6 +1,3 @@
-Got it—I've updated the `README.md` to use `automatePythonUniversal.py` throughout.
-
-```markdown
 # coding-compressed
 
 Compress your code with inbuilt python automating everything.

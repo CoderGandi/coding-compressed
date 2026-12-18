@@ -2,10 +2,8 @@
 
 This repository contains Python standard-library automation scripts that generate and emit Python code blocks, loops, classes, functions, comprehensions, and exception handlers while tracking indentation automatically.
 
-* **`automation.py` (Windows + IDLE):** Uses `ctypes` (`user32.dll`) to send keystrokes and shortcuts directly to a focused Python IDLE editor window, relying on IDLE's automatic indentation after `:` and tracking `_INDENT`.
-* **`pywriter_mobile.py` (Android / iOS — Buffer & ADB):** Works without `ctypes` on mobile environments (such as Termux, Pydroid 3, and Pythonista) using an in-memory code buffer (`"buffer"` mode) or Android Debug Bridge (`"adb"` mode).
-* **No-ADB Mobile Variant (Buffer Only):** A lightweight mobile module that builds code in memory, writes `.py` files, and copies to the clipboard (when supported) with zero ADB dependency.
-
+* **`automatePython.py` (Windows + IDLE):** Uses `ctypes` (`user32.dll`) to send keystrokes and shortcuts directly to a focused Python IDLE editor window, relying on IDLE's automatic indentation after `:` and tracking `_INDENT`.
+* **`automatePythonforMobile.py` (Android / iOS — Buffer & ADB):** Works without `ctypes` on mobile environments (such as Termux, Pydroid 3, and Pythonista) using an in-memory code buffer (`"buffer"` mode)
 ---
 
 ## Safety & Failsafes
